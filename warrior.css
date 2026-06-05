@@ -1,0 +1,21 @@
+body{
+
+    margin:0;
+
+    background-color:#e8d8b5;
+
+
+}
+
+.page{
+
+    width:100vw;
+
+    height:100vh;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
